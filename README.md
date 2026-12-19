@@ -1,6 +1,6 @@
 # zoltanfool
 
-A small byte-level language model for Python code, written by hand in PyTorch. I'm building it module by module as a course lesson, starting from the data and the baselines it has to beat.
+A small byte-level language model for Python code, written by hand in PyTorch.
 
 ## Status
 
